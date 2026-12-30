@@ -46,10 +46,10 @@ function Menu({ tab, open }) {
 
 function Shell({ session }) {
   const { demo, problems, loading, refresh, save } = useStore();
-  const [tab, setTab] = useState('overview');
-  const [seen, setSeen] = useState(['overview']); // opened tabs stay mounted
+  const [tab, setTab] = useState(() => MENU.flatMap(m => Array.isArray(m[1]) ? m[1] : [m]).some(x => '#' + x[0] === location.hash) ? location.hash.slice(1) : 'overview');
+  const [seen, setSeen] = useState([tab]); // opened tabs stay mounted
   const [kind, setKind] = useState('Indian stock');
-  const open = t => { setTab(t); setSeen(s => s.includes(t) ? s : [...s, t]); };
+  const open = t => { history.replaceState(null, '', '#' + t); setTab(t); setSeen(s => s.includes(t) ? s : [...s, t]); };
   const addBond = () => { setKind('Bond'); open('add'); };
 
   const render = {

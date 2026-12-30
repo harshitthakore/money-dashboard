@@ -1,7 +1,25 @@
 {
   "name": "money-dashboard",
+  "version": "1.0.0",
+  "description": "Track Indian, US and Korean investments, mutual funds, bonds and IPOs in one dashboard.",
   "private": true,
   "type": "module",
+  "author": "harshitthakore",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harshitthakore/money-dashboard.git"
+  },
+  "keywords": [
+    "portfolio",
+    "stocks",
+    "ipo",
+    "mutual-funds",
+    "react",
+    "nodejs"
+  ],
+  "engines": {
+    "node": ">=20.12"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
