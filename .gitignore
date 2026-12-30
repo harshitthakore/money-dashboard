@@ -3,3 +3,11 @@ dist
 .env
 .env*.local
 .vercel
+
+# Personal portfolio data must never be committed
+holdings*.json
+*.xlsx
+*.xls
+*.csv
+*.pdf
+cache.json
