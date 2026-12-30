@@ -1,0 +1,5 @@
+{
+  "framework": "vite",
+  "functions": { "api/index.js": { "maxDuration": 300 } },
+  "rewrites": [{ "source": "/api/:route", "destination": "/api/index?route=:route" }]
+}

@@ -1,0 +1,16 @@
+export const TIPS = {
+  'Rank': 'Order by score. 1 is the highest score in this list.',
+  'IPO': 'Initial Public Offering: a company sells its shares to the public for the first time.\nMainboard = larger companies. SME = small companies, with a much larger minimum and more risk.',
+  'Status': 'When bidding opens or closes. "Bidding over" means you can no longer apply.',
+  'GMP premium': 'GMP (Grey Market Premium): how far above the issue price the shares trade unofficially before listing.\nExample: price ₹100 and GMP ₹20 = 20%. It is only a hint and keeps changing.',
+  'Big institutions (QIB)': 'QIB (Qualified Institutional Buyers): large investors such as mutual funds, insurers and banks.\n5× means they asked for 5 times the shares set aside for them.',
+  'Total subscription': 'Demand from all investors together.\n10× = 10 times the shares on offer. The higher it is, the harder it is to get an allotment.',
+  'Profit growth a year': 'How fast the company\'s profit grew each year on average (CAGR).',
+  'Sales growth a year': 'How fast the company\'s revenue grew each year on average (CAGR).',
+  'Profit margin': 'How much of every ₹100 of sales is left as profit after tax (PAT margin).',
+  'Score out of 100': 'The points for the factors added up. It is not a chance or a promise of profit.',
+  'Past IPOs with this score that opened above issue price': 'Of earlier IPOs in the same score range, how many opened above their issue price.',
+  'OFS': 'Offer For Sale: existing owners or investors sell their own shares. The money goes to them, not to the company.\nThe opposite is a "fresh issue", where the money goes into the company.',
+  'P/E': 'Price to Earnings: how many rupees you pay for ₹1 of yearly profit.\nCompare it with companies in the same sector.',
+  'RHP': 'Red Herring Prospectus: the official IPO document, covering the business, profits, debt and risks.',
+};
